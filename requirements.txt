@@ -1,0 +1,4 @@
+bleak
+customtkinter
+pydirectinput; platform_system == "Windows"
+pynput; platform_system != "Windows"

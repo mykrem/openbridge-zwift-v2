@@ -1,0 +1,14 @@
+{
+  "bindings": {
+    "plus": "k",
+    "minus": "i",
+    "up": "up",
+    "down": "down",
+    "left": "left",
+    "right": "right",
+    "a": "enter",
+    "b": "escape",
+    "y": "v",
+    "z": "c"
+  }
+}

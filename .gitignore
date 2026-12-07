@@ -1,0 +1,11 @@
+# Built executables / PyInstaller output
+*.exe
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
