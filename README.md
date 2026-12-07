@@ -3,7 +3,7 @@
 Turns a Zwift Click v2 (BLE) controller into a keyboard macro pad. Button presses
 become real key down / key up events, so holding a button holds the key.
 
-![OpenBridge main screen](docs/screenshot.png)
+![OpenBridge button mapping screen](docs/screenshot.png)
 
 ## Run
 
